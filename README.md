@@ -93,10 +93,11 @@ I always have the passion to be better, and I always seek to improve my knowledg
     <strong><a href="https://github.com/mrx7014/TermuxKDE">TermuxKDE</a></strong> -
     <strong><a href="https://github.com/mrx7014/SpoofingCollection">SpoofingCollection (Discontinued)</a></strong> -
     <strong><a href="https://github.com/chisewaguri/systemapp_nuker">systemapp_nuker</a></strong> -
-    <strong><a href="https://github.com/juanma0511/kknd_Root_Detector">kknd_Root_Detector</a></strong> -
+    <strong><a href="https://github.com/juanma0511/kknd-Root-Detector">kknd-Root-Detector</a></strong> -
     <strong><a href="https://github.com/dpejoh/specter">specter</a></strong> -
     <strong><a href="https://github.com/dnascorpionofficial/KsuWebUI-SN">KsuWebUI-SN</a></strong> -
-    <strong><a href="https://github.com/dnascorpionofficial/STingerLab-SN">STingerLab-SN</a></strong>
+    <strong><a href="https://github.com/dnascorpionofficial/STingerLab-SN">STingerLab-SN</a></strong> -
+    <strong><a href="https://github.com/juanma0511/kknd-Root-Detector">kknd-Root-Detector</a></strong>
 </div>
 
   ## 💰 You can support me by Donating, your help to me will always be appreciated!
