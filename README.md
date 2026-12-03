@@ -96,8 +96,7 @@ I always have the passion to be better, and I always seek to improve my knowledg
     <strong><a href="https://github.com/juanma0511/kknd-Root-Detector">kknd-Root-Detector</a></strong> -
     <strong><a href="https://github.com/dpejoh/specter">specter</a></strong> -
     <strong><a href="https://github.com/dnascorpionofficial/KsuWebUI-SN">KsuWebUI-SN</a></strong> -
-    <strong><a href="https://github.com/dnascorpionofficial/STingerLab-SN">STingerLab-SN</a></strong> -
-    <strong><a href="https://github.com/juanma0511/kknd-Root-Detector">kknd-Root-Detector</a></strong>
+    <strong><a href="https://github.com/dnascorpionofficial/STingerLab-SN">STingerLab-SN</a></strong>
 </div>
 
   ## 💰 You can support me by Donating, your help to me will always be appreciated!
